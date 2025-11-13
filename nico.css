@@ -1,0 +1,33 @@
+caption {
+    background-color: rgb(35, 124, 240);
+    color: white;
+    font-size: 26px;
+}
+thead {
+    background-color: rgb(113, 160, 230);
+    color: black;
+}
+table {
+    border-collapse: collapse;
+    border: solid rgb(28, 118, 236);
+    padding: 0px;
+    width: 80%;
+    margin: auto;
+}
+tr {
+    text-align: left;
+}
+tfoot {
+    border: solid black;
+}
+body {
+    display: grid;
+    grid-area: b;
+}
+td {
+    text-align: right;
+    padding-right: 10px;
+}
+.Cim {
+    text-align: left;
+}
